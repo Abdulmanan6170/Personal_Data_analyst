@@ -38,20 +38,8 @@ Activate your virtual environment, then run:
 streamlit run app.py
 ```
 
-Open the displayed local URL to use the app.
-
-## Deployment on Streamlit Cloud
-
-1. Push this repository to GitHub.
-2. Sign in to Streamlit Cloud and create a new app.
-3. Select the GitHub repository and branch.
-4. Set the main file to `app.py`.
-5. Streamlit Cloud will install packages from `requirements.txt`.
+ app link: https://personaldataanalyst-zkgfkzkuvysmaywmssbpf7.streamlit.app/
 
 > Note: the local `ollama` option will not work on Streamlit Cloud. Use the built-in prompt suggestions for remote deployment.
 
-## Notes
 
-- Keep `venv/` out of version control.
-- `app.py` should remain the main Streamlit entrypoint.
-- Use `analyst` as a package for logic separation and easier maintenance.
